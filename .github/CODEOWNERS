@@ -1,0 +1,34 @@
+# OSS Usage Policy, Section 1 (v2.3 change 8, PENSA-1383): dependency manifests and lockfiles
+# are owned by the OSS Review Authority, team release-managers. A pull request that adds or
+# changes a dependency needs that team's review on the release branch
+# (Pensasystems/admin .github/repos/<repo>.yml sets "Require review from Code Owners").
+# Keep this block last: in CODEOWNERS the last matching pattern wins.
+**/Pipfile @Pensasystems/release-managers
+**/Pipfile.lock @Pensasystems/release-managers
+**/requirements*.txt @Pensasystems/release-managers
+**/pyproject.toml @Pensasystems/release-managers
+**/uv.lock @Pensasystems/release-managers
+**/poetry.lock @Pensasystems/release-managers
+**/setup.py @Pensasystems/release-managers
+**/setup.cfg @Pensasystems/release-managers
+**/package.json @Pensasystems/release-managers
+**/package-lock.json @Pensasystems/release-managers
+**/yarn.lock @Pensasystems/release-managers
+**/pnpm-lock.yaml @Pensasystems/release-managers
+**/Podfile @Pensasystems/release-managers
+**/Podfile.lock @Pensasystems/release-managers
+**/*.podspec @Pensasystems/release-managers
+**/Package.swift @Pensasystems/release-managers
+**/Package.resolved @Pensasystems/release-managers
+**/Cartfile @Pensasystems/release-managers
+**/Cartfile.resolved @Pensasystems/release-managers
+**/build.gradle @Pensasystems/release-managers
+**/build.gradle.kts @Pensasystems/release-managers
+**/settings.gradle @Pensasystems/release-managers
+**/settings.gradle.kts @Pensasystems/release-managers
+**/libs.versions.toml @Pensasystems/release-managers
+**/gradle.lockfile @Pensasystems/release-managers
+**/pubspec.yaml @Pensasystems/release-managers
+**/pubspec.lock @Pensasystems/release-managers
+**/go.mod @Pensasystems/release-managers
+**/go.sum @Pensasystems/release-managers
