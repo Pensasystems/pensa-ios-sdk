@@ -22,12 +22,17 @@
 **/Package.resolved @Pensasystems/release-managers
 **/Cartfile @Pensasystems/release-managers
 **/Cartfile.resolved @Pensasystems/release-managers
+**/Gemfile @Pensasystems/release-managers
+**/Gemfile.lock @Pensasystems/release-managers
+**/Pluginfile @Pensasystems/release-managers
+**/*.gemspec @Pensasystems/release-managers
 **/build.gradle @Pensasystems/release-managers
 **/build.gradle.kts @Pensasystems/release-managers
 **/settings.gradle @Pensasystems/release-managers
 **/settings.gradle.kts @Pensasystems/release-managers
 **/libs.versions.toml @Pensasystems/release-managers
 **/gradle.lockfile @Pensasystems/release-managers
+**/gradle-wrapper.properties @Pensasystems/release-managers
 **/pubspec.yaml @Pensasystems/release-managers
 **/pubspec.lock @Pensasystems/release-managers
 **/go.mod @Pensasystems/release-managers
